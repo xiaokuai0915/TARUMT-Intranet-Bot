@@ -2,9 +2,9 @@
 
 [![Invite Bot](https://img.shields.io/badge/Discord-Invite%20Bot%20%2F%20%E9%82%80%E8%AF%B7%E6%9C%BA%E5%99%A8%E4%BA%BA-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/oauth2/authorize?client_id=1571890752328437780&permissions=18432&integration_type=0&scope=bot+applications.commands)
 
-An automated, bilingual (English / 简体中文) Discord Bot built for TAR UMT students to check weekly timetables, track tuition bills, and receive proactive evening notifications directly in Discord DMs.
+An automated, bilingual (English / 简体中文) Discord Bot built for TAR UMT students to check weekly timetables, track tuition bills, view exam results, and receive proactive evening notifications directly in Discord DMs.
 
-专为 TAR UMT（拉曼理工大学）学生打造的中英双语 Discord 机器人，支持直接在 Discord 内查询周课表、今日课程、学费账单，并提供每晚自动巡检与私信提醒功能。
+专为 TAR UMT（拉曼理工大学）学生打造的中英双语 Discord 机器人，支持直接在 Discord 内查询周课表、今日课程、学费账单与考试成绩，并提供每晚自动巡检与私信提醒功能。
 
 ---
 
@@ -35,6 +35,9 @@ All commands support ephemeral (private) responses so your personal academic and
 | `/billing` | Check your current tuition bills, amounts, and payment due dates. | 查询当前的学费账单明细、金额及缴费截止日期。 |
 | `/remind` | Open an interactive control panel to toggle automated DM notifications on/off. | 打开交互式按钮面板，自由开关各项自动私信提醒。 |
 | `/language` | Switch the Bot's display language between **English** and **简体中文**. | 切换机器人的显示语言（**English** / **简体中文**）。 |
+| `/next` | Show your next upcoming class: course, venue, lecturer, time, and how long until it starts. | 显示下一节课的课程名称、地点、讲师、时间，以及距离上课还有多久。 |
+| `/result` | Choose **Semester Result** or **Overall Result** to view course grades, GPA/CGPA, credit hours and TCHE. | 选择 **学期成绩** 或 **总成绩**，查看各科等级、GPA/CGPA、学分与 TCHE。 |
+
 
 ### 🔔 Automated Evening Checks (22:00 MYT) / 每晚自动巡检规则
 Every night at **22:00 (Malaysia Time, UTC+8)**, the Bot automatically checks your Intranet status if you have enabled reminders:  
@@ -79,8 +82,8 @@ By using `/bind` and interacting with this Bot, you acknowledge and agree to the
   **暂不开源说明与个人自部署申请：** 本项目的核心源码**暂时不会开源**。由于本人无法保证所有自行架设该代码的人都不会将其魔改用于非法用途（如搭建钓鱼机器人窃取密码或恶意攻击学校内网），为了保护同学与学校系统的安全，源码将保持私有。但如果你对这个项目确实感兴趣，同时担心个人资料安全、希望自己架设供个人使用，**可以联系我获取源代码，但请不要欺骗我。**
 
 ### 5. Feature Scope & Future Suggestions / 功能边界与建议反馈
-- **Sufficient as a Reminder Tool:** The current feature set is intentionally focused on daily schedule and billing reminders, which is already sufficient for its intended purpose. **Features involving critical applications, exam timetables/results, or sensitive personal actions will not be considered** — nobody should rely on a third-party Bot for high-stakes academic matters.  
-  **功能定位说明：** 目前的功能作为一款日常提醒机器人已经足够使用。**涉及重要申请、考试时间/成绩查询或各类触及高度个人隐私的操作将不会考虑加入**——这种关乎学业的大事，本就不应该依赖第三方机器人来处理。
+- **Sufficient as a Reminder Tool:** The current feature set is intentionally focused on daily schedule and billing reminders, with **exam results offered as a display-only convenience** (read on demand, never submitted anywhere). **Features involving critical applications, official submissions, or sensitive personal actions will not be considered** — nobody should rely on a third-party Bot for high-stakes academic matters.  
+  **功能定位说明：** 目前的功能作为一款日常提醒机器人已经足够使用，**考试成绩仅作为只读的便捷展示**（按需读取，不会代你提交任何内容）。**涉及重要申请、官方提交或各类触及高度个人隐私的操作将不会考虑加入**——这种关乎学业的大事，本就不应该依赖第三方机器人来处理。
 - **No Auto-Attendance:** Automated attendance check-in is technically near-impossible as it requires being connected to the campus network, and **even if it were possible, I will never build it.** If you are looking for an auto-attendance tool, you might want to consider dropping out instead.  
   **关于自动点名：** 自动点名在技术上几乎不可能实现（需要连接校园内网验证），而且**就算能做到我也不会做**。如果你需要这个功能，不如考虑退学吧。
 - **Feature Suggestions Welcome:** If you think there are other **reasonable and practical features** that would fit this Bot well, feel free to suggest them — I will definitely consider adding them!  
